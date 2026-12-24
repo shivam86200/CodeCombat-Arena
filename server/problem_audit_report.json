@@ -1,0 +1,19 @@
+{
+  "totalScanned": 529,
+  "certifiedValid": 529,
+  "repairedCount": 4,
+  "manualReviewRequired": 0,
+  "errorsFound": {
+    "invalidTestCases": 0,
+    "signatureMismatches": 0,
+    "starterCodeMismatches": 0,
+    "missingHiddenTests": 0,
+    "malformedExamples": 0
+  },
+  "repairedSlugs": [
+    "two-sum",
+    "permutations-i",
+    "fraction-to-recurring-decimal",
+    "permutations"
+  ]
+}
