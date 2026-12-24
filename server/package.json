@@ -1,0 +1,41 @@
+{
+  "name": "codecombat-arena-server",
+  "version": "1.0.0",
+  "description": "CodeCombat Arena — Express/MongoDB backend",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed:problems": "node src/scripts/seedProblems.js",
+    "audit:problems": "node src/scripts/auditProblems.js",
+    "validate:problems": "node src/scripts/auditProblems.js",
+    "validate:starter-code": "node src/scripts/auditProblems.js",
+    "test:problems": "node src/scripts/auditProblems.js",
+    "test:compiler": "node src/scripts/testJudge.js",
+    "test:judge": "node src/scripts/testJudge.js",
+    "test:regression": "node src/scripts/testRegression.js",
+    "test:integrity": "node src/scripts/testSourceIntegrity.js",
+    "test:consistency": "node src/scripts/testRunSubmitConsistency.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.4.0",
+    "firebase-admin": "^11.11.1",
+    "helmet": "^8.1.0",
+    "joi": "^18.1.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.0",
+    "nodemailer": "^8.0.7",
+    "socket.io": "^4.7.2",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
